@@ -1,4 +1,4 @@
-本文将以简介明了的方式，介绍在 Linux 上部署和维护 Blessing Skin Server 的常规操作。
+本文将介绍在 Linux 上有关 Blessing Skin Server 部署和维护的基本操作。
 
 # 部署
 ## 1. 安装 Docker
