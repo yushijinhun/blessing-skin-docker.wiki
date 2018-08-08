@@ -29,7 +29,7 @@ BS 在启动时会生成一个随机密码来保护配置页面，以防止未�
 ```
 sudo docker exec bs1 setup-password get
 ```
-然后访问 BS 首页（如果在部署在本机，则可能是 `http://localhost:8080/`），输入用户名 `admin` 和上一步中的密码，就可以进入配置页面了。
+然后访问 BS 首页（如果在部署在本机，则 URL 一般是 `http://localhost:8080/`），输入用户名 `admin` 和上一步中的密码，就可以进入配置页面了。
 
 
 # 数据备份
