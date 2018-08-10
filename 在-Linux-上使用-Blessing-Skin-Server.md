@@ -11,10 +11,10 @@ docker run --name bs1 -p 8080:80 -v bs-data:/var/lib/blessing-skin-server -d yus
 ```
  * `--name bs1` 指将此容器命名为 `bs1`。你可以将 `bs1` 替换为其他名称。
  * `-p 8080:80` 指监听宿主机的 8080 端口。你可以将其中的 8080 替换为其他端口号，例如 `-p 80:80` 会使 BS 监听 80 端口。（[关于端口映射]）
- * `-v bs-data:/var/lib/blessing-skin-server` 指使用数据卷 `bs-data`（若不存在则会自动创建），BS 的所有数据都存储在此卷中。你可以将 `bs-data` 替换为其他名称。（[关于数据卷]）
+ * `-v bs-data:/var/lib/blessing-skin-server` 指使用[数据卷] `bs-data`（若不存在则会自动创建），BS 的所有数据都存储在此卷中。你可以将 `bs-data` 替换为其他名称。
 
 [关于端口映射]:https://docs.docker.com/config/containers/container-networking/#published-ports
-[关于数据卷]:https://docs.docker.com/storage/volumes/
+[数据卷]:https://docs.docker.com/storage/volumes/
 
 ## 3. 配置皮肤站
 访问 BS 首页（如果在部署在本机，则 URL 一般是 `http://localhost:8080/`），就可以看到配置页面了。
