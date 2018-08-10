@@ -17,11 +17,7 @@ docker run --name bs1 -p 8080:80 -v bs-data:/var/lib/blessing-skin-server -d yus
 [关于数据卷]:https://docs.docker.com/storage/volumes/
 
 ## 3. 配置皮肤站
-BS 在启动时会生成一个随机密码来保护配置页面，以防止未经授权的人访问。使用以下命令查看该密码：
-```
-docker exec bs1 setup-password get
-```
-然后访问 BS 首页（如果在部署在本机，则 URL 一般是 `http://localhost:8080/`），输入用户名 `admin` 和上一步中的密码，就可以进入配置页面了。
+访问 BS 首页（如果在部署在本机，则 URL 一般是 `http://localhost:8080/`），就可以看到配置页面了。
 
 
 # 数据备份
